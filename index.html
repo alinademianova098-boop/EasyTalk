@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EasyTalk — онлайн-школа іноземних мов. Англійська, німецька, польська, французька та іспанська для студентів і дорослих.">
+  <meta name="theme-color" content="#172b3a">
+  <title>EasyTalk — мови відкривають світ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span data-i18n="announcement">Почни говорити впевнено — перше заняття за нами!</span>
+    <a href="#contact" data-i18n="announcementLink">Записатися <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="EasyTalk — на головну">
+      <span class="brand-mark">e<span>·</span></span>
+      <span class="brand-name">easy<span>talk</span><small>LANGUAGE STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="#courses" data-i18n="navCourses">Курси</a>
+      <a href="#method" data-i18n="navMethod">Методика</a>
+      <a href="#teachers" data-i18n="navTeachers">Викладачі</a>
+      <a href="#pricing" data-i18n="navPricing">Вартість</a>
+      <a href="#contact" data-i18n="navContact">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">EN</button>
+      <a class="button button-small button-dark" href="#contact" data-i18n="headerCta">Пробне заняття <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">ОНЛАЙН-ШКОЛА ІНОЗЕМНИХ МОВ</span></div>
+        <h1 data-i18n="heroTitle">Світ ближче,<br><em>коли ти</em> говориш.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Вивчай мови для навчання, кар’єри й подорожей. Практичні заняття, підтримка викладача та прогрес, який ти відчуваєш.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact" data-i18n="heroCta">Обрати свій курс <span>↗</span></a>
+          <a class="text-link" href="#courses" data-i18n="heroSecondary">Переглянути мови <span>↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>О</span><span>М</span><span>А</span><span>+</span></div>
+          <div><strong data-i18n="proofTitle">Навчання з людяним підходом</strong><small data-i18n="proofText">Твій темп. Твоя мета. Твій результат.</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ілюстрація мовного навчання">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card card-note"><span class="note-label">TODAY'S NOTE</span><strong>¡Hola!</strong><small>Spanish · A1</small><span class="note-spark">✳</span></div>
+        <div class="art-card card-chat"><span class="chat-dot"></span><span data-i18n="chatBubble">You can do it!</span><b>↗</b></div>
+        <div class="hero-globe"><span class="globe-lat"></span><span class="globe-long"></span><b>hello<br><i>世界</i></b></div>
+        <div class="floating-word word-one">bonjour</div><div class="floating-word word-two">hallo!</div>
+        <div class="art-caption"><span>01 / 05</span><span data-i18n="artCaption">П’ять мов. Безліч можливостей.</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Мови школи">
+      <div class="ticker-track"><span>ENGLISH ✳</span><span>DEUTSCH ✳</span><span>POLSKI ✳</span><span>FRANÇAIS ✳</span><span>ESPAÑOL ✳</span><span>ENGLISH ✳</span><span>DEUTSCH ✳</span><span>POLSKI ✳</span><span>FRANÇAIS ✳</span><span>ESPAÑOL ✳</span></div>
+    </section>
+
+    <section class="section-wrap courses-section" id="courses">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="coursesEyebrow">ОБИРАЙ СВІЙ НАПРЯМ</span></div><h2 data-i18n="coursesTitle">Мова, яка <em>відкриває</em><br>нові двері.</h2></div>
+        <p data-i18n="coursesIntro">П’ять популярних мов — одна зрозуміла система навчання. Обирай напрям і рухайся до своєї мети крок за кроком.</p>
+      </div>
+      <div class="course-grid">
+        <article class="course-card course-english"><div class="course-top"><span class="course-flag">🇬🇧</span><span class="course-level">A1 — C2</span></div><h3>English</h3><p data-i18n="englishDesc">Для кар’єри, навчання, подорожей і вільного спілкування.</p><div class="course-bottom"><span data-i18n="courseOnline">Онлайн · індивідуально / група</span><a href="#contact" aria-label="Записатися на англійську">↗</a></div></article>
+        <article class="course-card course-german"><div class="course-top"><span class="course-flag">🇩🇪</span><span class="course-level">A1 — C1</span></div><h3>Deutsch</h3><p data-i18n="germanDesc">Для навчання, роботи та впевненого життя в німецькомовному середовищі.</p><div class="course-bottom"><span data-i18n="courseOnline">Онлайн · індивідуально / група</span><a href="#contact" aria-label="Записатися на німецьку">↗</a></div></article>
+        <article class="course-card course-polish"><div class="course-top"><span class="course-flag">🇵🇱</span><span class="course-level">A1 — C1</span></div><h3>Polski</h3><p data-i18n="polishDesc">Для адаптації, навчання, роботи та щоденних ситуацій у Польщі.</p><div class="course-bottom"><span data-i18n="courseOnline">Онлайн · індивідуально / група</span><a href="#contact" aria-label="Записатися на польську">↗</a></div></article>
+        <article class="course-card course-french"><div class="course-top"><span class="course-flag">🇫🇷</span><span class="course-level">A1 — C1</span></div><h3>Français</h3><p data-i18n="frenchDesc">Для культури, подорожей, міжнародних можливостей і задоволення.</p><div class="course-bottom"><span data-i18n="courseOnline">Онлайн · індивідуально / група</span><a href="#contact" aria-label="Записатися на французьку">↗</a></div></article>
+        <article class="course-card course-spanish"><div class="course-top"><span class="course-flag">🇪🇸</span><span class="course-level">A1 — C1</span></div><h3>Español</h3><p data-i18n="spanishDesc">Для яскравих подорожей, нових знайомств і легкого спілкування.</p><div class="course-bottom"><span data-i18n="courseOnline">Онлайн · індивідуально / група</span><a href="#contact" aria-label="Записатися на іспанську">↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="method-section" id="method">
+      <div class="section-wrap method-layout">
+        <div class="method-visual"><div class="method-sticker">LEARN<br><span>BY</span><br>DOING ✳</div><div class="method-big">01<span>—</span>04</div><p data-i18n="methodVisualCaption">Менше зубріння.<br>Більше живої мови.</p></div>
+        <div class="method-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="methodEyebrow">НАША МЕТОДИКА</span></div>
+          <h2 data-i18n="methodTitle">Не просто вчи.<br><em>Користуйся</em> мовою.</h2>
+          <p data-i18n="methodIntro">Ми будуємо навчання навколо реальних ситуацій, щоб нові слова та граматика одразу ставали частиною твого спілкування.</p>
+          <div class="method-steps">
+            <div><span>01</span><section><b data-i18n="step1Title">Визначаємо рівень</b><p data-i18n="step1Text">З’ясовуємо, що ти вже знаєш і до чого прагнеш.</p></section></div>
+            <div><span>02</span><section><b data-i18n="step2Title">Створюємо маршрут</b><p data-i18n="step2Text">Плануємо програму під твій графік та цілі.</p></section></div>
+            <div><span>03</span><section><b data-i18n="step3Title">Практикуємо щотижня</b><p data-i18n="step3Text">Говоріння, аудіювання, читання та письмо в балансі.</p></section></div>
+            <div><span>04</span><section><b data-i18n="step4Title">Бачимо прогрес</b><p data-i18n="step4Text">Регулярно оцінюємо результат і коригуємо план.</p></section></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap audience-section" id="teachers">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="audienceEyebrow">НАВЧАННЯ ПІД ТВОЇ ЗАДАЧІ</span></div><h2 data-i18n="audienceTitle">Твоя мета —<br><em>наш спільний</em> маршрут.</h2></div>
+        <p data-i18n="audienceIntro">EasyTalk створена для студентів і дорослих, яким потрібна мова не «колись», а для конкретних можливостей уже сьогодні.</p>
+      </div>
+      <div class="audience-grid">
+        <article class="audience-card"><span class="audience-number">01 / STUDY</span><div class="audience-icon">✳</div><h3 data-i18n="studentTitle">Для студентів</h3><p data-i18n="studentText">Підготовка до навчання, академічна лексика, міжнародні програми та впевненість на заняттях.</p><a href="#contact" class="text-link" data-i18n="learnMore">Дізнатися більше ↗</a></article>
+        <article class="audience-card"><span class="audience-number">02 / CAREER</span><div class="audience-icon">↗</div><h3 data-i18n="adultTitle">Для дорослих</h3><p data-i18n="adultText">Мова для кар’єрного розвитку, співбесід, ділового листування, переїзду та подорожей.</p><a href="#contact" class="text-link" data-i18n="learnMore">Дізнатися більше ↗</a></article>
+        <article class="audience-card audience-quote"><span class="quote-mark">“</span><blockquote data-i18n="quote">Впевненість приходить не до тих, хто знає всі слова, а до тих, хто починає говорити.</blockquote><span data-i18n="quoteAuthor">Філософія EasyTalk</span></article>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="pricingEyebrow">ПРОЗОРО ТА ЗРУЧНО</span></div><h2 data-i18n="pricingTitle">Інвестиція у <em>твої</em><br>можливості.</h2></div>
+          <p data-i18n="pricingIntro">Обирай формат, який відповідає твоєму темпу. Остаточну програму та графік узгодимо після знайомства.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card"><span class="price-label" data-i18n="price1Label">САМОСТІЙНИЙ РИТМ</span><h3 data-i18n="price1Title">Мінігрупа</h3><div class="price"><strong>250</strong><span>₴ / <span data-i18n="lesson">заняття</span></span></div><p data-i18n="price1Text">Навчання в невеликій групі, спільна практика та підтримка викладача.</p><ul><li data-i18n="price1Feature1">До 6 учасників</li><li data-i18n="price1Feature2">60 хвилин онлайн</li><li data-i18n="price1Feature3">Навчальні матеріали</li></ul><a href="#contact" class="button button-outline" data-i18n="choosePlan">Обрати формат <span>↗</span></a></article>
+          <article class="price-card price-featured"><span class="popular-tag" data-i18n="popular">ПОПУЛЯРНИЙ ВИБІР</span><span class="price-label" data-i18n="price2Label">МАКСИМУМ УВАГИ</span><h3 data-i18n="price2Title">Індивідуально</h3><div class="price"><strong>450</strong><span>₴ / <span data-i18n="lesson">заняття</span></span></div><p data-i18n="price2Text">Персональна програма, гнучкий графік і фокус на твоїй цілі.</p><ul><li data-i18n="price2Feature1">Один на один із викладачем</li><li data-i18n="price2Feature2">60 хвилин онлайн</li><li data-i18n="price2Feature3">Персональний план прогресу</li></ul><a href="#contact" class="button button-primary" data-i18n="choosePlan">Обрати формат <span>↗</span></a></article>
+          <article class="price-card"><span class="price-label" data-i18n="price3Label">ПЕРШИЙ КРОК</span><h3 data-i18n="price3Title">Пробне заняття</h3><div class="price"><strong data-i18n="free">0</strong><span>₴ / <span data-i18n="firstMeet">перша зустріч</span></span></div><p data-i18n="price3Text">Знайомство, визначення рівня та рекомендації щодо навчання.</p><ul><li data-i18n="price3Feature1">20 хвилин онлайн</li><li data-i18n="price3Feature2">Без зобов’язань</li><li data-i18n="price3Feature3">План наступних кроків</li></ul><a href="#contact" class="button button-outline" data-i18n="choosePlan">Обрати формат <span>↗</span></a></article>
+        </div>
+        <p class="pricing-note" data-i18n="pricingNote">* Ціни наведені як приклад тарифів навчального проєкту та можуть бути змінені.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout">
+        <div class="contact-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="contactEyebrow">ПОЧНЕМО ЗІ ЗНАЙОМСТВА</span></div>
+          <h2 data-i18n="contactTitle">Твоя наступна<br>мова починається<br><em>з одного слова.</em></h2>
+          <p data-i18n="contactIntro">Залиш заявку — ми зв’яжемося, щоб обговорити твою мету, підібрати мову та формат навчання.</p>
+          <div class="contact-details"><a href="mailto:a.demianova_femp_17_24_b_d@knute.edu.ua">a.demianova_femp_17_24_b_d@knute.edu.ua</a><a href="tel:+380961706192">+38 (096) 170-61-92</a></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label><span data-i18n="formName">Твоє ім’я</span><input name="name" type="text" required placeholder="Наприклад, Олена" data-i18n-placeholder="namePlaceholder"></label>
+          <label><span data-i18n="formEmail">Електронна пошта</span><input name="email" type="email" required placeholder="name@email.com"></label>
+          <label><span data-i18n="formLanguage">Яку мову хочеш вивчати?</span><select name="language" required><option value="" data-i18n="selectPlaceholder">Обери мову</option><option>English</option><option>Deutsch</option><option>Polski</option><option>Français</option><option>Español</option></select></label>
+          <label><span data-i18n="formGoal">Твоя мета</span><textarea name="goal" rows="3" placeholder="Розкажи коротко, для чого тобі мова..." data-i18n-placeholder="goalPlaceholder"></textarea></label>
+          <button class="button button-primary form-submit" type="submit"><span data-i18n="formSubmit">Надіслати заявку</span> <span>↗</span></button>
+          <p class="form-note" data-i18n="formNote">Натискаючи кнопку, ти погоджуєшся на обробку наданих контактних даних для відповіді на заявку.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-wrap">
+      <a class="brand brand-footer" href="#home"><span class="brand-mark">e<span>·</span></span><span class="brand-name">easy<span>talk</span><small>LANGUAGE STUDIO</small></span></a>
+      <p data-i18n="footerTagline">Відкривай світ. Починай говорити.</p>
+      <div class="footer-links"><a href="#courses" data-i18n="navCourses">Курси</a><a href="#method" data-i18n="navMethod">Методика</a><a href="#pricing" data-i18n="navPricing">Вартість</a><a href="#contact" data-i18n="navContact">Контакти</a></div>
+    </div>
+    <div class="footer-bottom section-wrap">
+      <span>© <span id="year">2026</span> Дем'янова Аліна · 3-17 ФЕМП. <span data-i18n="rights">Усі права захищені.</span></span>
+      <span><a href="mailto:a.demianova_femp_17_24_b_d@knute.edu.ua">a.demianova_femp_17_24_b_d@knute.edu.ua</a> · <a href="tel:+380961706192">096 170 61 92</a></span>
+      <span class="made-by" data-i18n="madeBy">Сайт розроблено Дем'яновою Аліною</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
